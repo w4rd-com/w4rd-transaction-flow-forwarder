@@ -1,0 +1,30 @@
+{
+  "name": "@w4rd/transaction-flow-forwarder",
+  "version": "0.1.0",
+  "description": "W4RD transaction flow forwarder for raw Solana transactions over JSON-RPC.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "w4rd-flow-forwarder": "./bin/w4rd-flow-forwarder.js",
+    "w4rd-send-transaction": "./bin/w4rd-send-transaction.js"
+  },
+  "scripts": {
+    "start": "node ./bin/w4rd-flow-forwarder.js",
+    "send": "node ./bin/w4rd-send-transaction.js",
+    "check": "node --check ./bin/w4rd-flow-forwarder.js && node --check ./bin/w4rd-send-transaction.js && node --check ./src/base58.js && node --check ./src/base64.js && node --check ./src/client.js && node --check ./src/config.js && node --check ./src/json-rpc.js && node --check ./src/server.js",
+    "test": "node --test"
+  },
+  "files": [
+    "bin",
+    "config",
+    "docs",
+    "src",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ]
+}

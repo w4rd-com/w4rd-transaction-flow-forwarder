@@ -1,0 +1,12 @@
+W4RD Transaction Flow Forwarder
+
+This repository is maintained by W4RD for transaction-flow partners who forward
+their signed raw Solana transactions into W4RD's partner-txn-router JSON-RPC
+ingress.
+
+The JSON-RPC request shape intentionally follows Solana
+sendTransaction conventions:
+
+  {"jsonrpc":"2.0","id":1,"method":"sendTransaction","params":["<base64_tx>",{"encoding":"base64"}]}
+
+Licensed under Apache-2.0.

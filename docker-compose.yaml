@@ -1,0 +1,12 @@
+services:
+  transaction_flow_forwarder:
+    image: ${ORG:-w4rd}/w4rd-transaction-flow-forwarder:${TAG:-local}
+    container_name: w4rd-transaction-flow-forwarder
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - ./.env
+    ports:
+      - "${PORT:-8898}:${PORT:-8898}"
+    restart: on-failure
